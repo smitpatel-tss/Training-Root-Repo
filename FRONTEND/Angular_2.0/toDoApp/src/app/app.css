@@ -1,0 +1,94 @@
+
+
+.app {
+  max-width: 450px;
+  margin: 60px auto;
+  background-color: #DCF0C3;
+  padding: 35px;
+  border: 2px solid #A47251;
+  box-shadow: 6px 6px 0px #A47251;
+}
+
+h2 {
+  margin: 0 0 25px 0;
+  font-size: 28px;
+  font-weight: normal;
+  border-bottom: 2px solid #A47251;
+  padding-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 30px 0 15px 0;
+  font-weight: normal;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #A47251;
+  background-color: #F0D8A1;
+  color: #A47251;
+  font-family: inherit;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  padding: 8px 14px;
+  background-color: #A47251;
+  color: #F0D8A1;
+  border: 2px solid #A47251;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background-color: #F0D8A1;
+  color: #A47251;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px dashed #A47251;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li span {
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.done span {
+  text-decoration: line-through;
+  opacity: 0.7;
+}

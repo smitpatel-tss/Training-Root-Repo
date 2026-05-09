@@ -1,0 +1,185 @@
+Sr no,Project Name,Epic ID,Epic,Story ID,Story,Task ID,Task,Description,ETA,Sub Task,ETA,Sprint Number,Sprint Name,Priority
+1,Chahero ki Kitaab,e1,User Authentication,s1,User Registration,t1,Signup UI,create responsive signup page,1d,"form validation (email, password rules)",6h,1,Sprint 1 - Authentication,High
+2,Chahero ki Kitaab,e1,User Authentication,s1,User Registration,t1,Signup UI,create responsive signup page,1d,error messages display,4h,1,Sprint 1 - Authentication,High
+3,Chahero ki Kitaab,e1,User Authentication,s1,User Registration,t2,Signup API,API for user registration,2d,DB integration,6h,1,Sprint 1 - Authentication,High
+4,Chahero ki Kitaab,e1,User Authentication,s1,User Registration,t2,Signup API,API for user registration,2d,input validation at backend,6h,1,Sprint 1 - Authentication,High
+5,Chahero ki Kitaab,e1,User Authentication,s1,User Registration,t3,OTP Verification,verify user via OTP,1d,OTP expiry handling,6h,1,Sprint 1 - Authentication,High
+6,Chahero ki Kitaab,e1,User Authentication,s1,User Registration,t3,OTP Verification,verify user via OTP,1d,retry limits for OTP attempts,4h,1,Sprint 1 - Authentication,High
+7,Chahero ki Kitaab,e1,User Authentication,s2,User Login,t4,Signin API,authenticate user credentials,2d,"token generation (JWT)",6h,1,Sprint 1 - Authentication,High
+8,Chahero ki Kitaab,e1,User Authentication,s2,User Login,t4,Signin API,authenticate user credentials,2d,input validation,4h,1,Sprint 1 - Authentication,High
+9,Chahero ki Kitaab,e1,User Authentication,s2,User Login,t5,Session Handling,manage JWT/session,2d,refresh token logic,6h,1,Sprint 1 - Authentication,High
+10,Chahero ki Kitaab,e1,User Authentication,s2,User Login,t5,Session Handling,manage JWT/session,2d,basic rate limiting for login attempts,6h,1,Sprint 1 - Authentication,High
+11,Chahero ki Kitaab,e1,User Authentication,s3,Password Management,t6,Forgot Password API,generate reset link/OTP,2d,email/SMS integration,6h,1,Sprint 1 - Authentication,High
+12,Chahero ki Kitaab,e1,User Authentication,s3,Password Management,t6,Forgot Password API,generate reset link/OTP,2d,retry limits,4h,1,Sprint 1 - Authentication,High
+13,Chahero ki Kitaab,e1,User Authentication,s3,Password Management,t7,Reset Password UI,UI to update password,1d,password validation,6h,1,Sprint 1 - Authentication,High
+14,Chahero ki Kitaab,e1,User Authentication,s3,Password Management,t7,Reset Password UI,UI to update password,1d,error handling & messages,4h,1,Sprint 1 - Authentication,High
+15,Chahero ki Kitaab,e2,Profile Management,s4,View Profile Details,t8,Fetch Profile API,Fetch Profile API,2d,design response DTO,6h,2,Sprint 2 - Profile Management,High
+16,Chahero ki Kitaab,e2,Profile Management,s4,View Profile Details,t8,Fetch Profile API,Fetch Profile API,2d,integrate DB query,6h,2,Sprint 2 - Profile Management,High
+17,Chahero ki Kitaab,e2,Profile Management,s4,View Profile Details,t9,Profile UI Screen,Profile UI Screen,1d,layout design,4h,2,Sprint 2 - Profile Management,High
+18,Chahero ki Kitaab,e2,Profile Management,s4,View Profile Details,t9,Profile UI Screen,Profile UI Screen,1d,data binding,4h,2,Sprint 2 - Profile Management,High
+19,Chahero ki Kitaab,e2,Profile Management,s4,View Profile Details,t10,Error Handling,Error Handling,1d,fallback UI,4h,2,Sprint 2 - Profile Management,High
+20,Chahero ki Kitaab,e2,Profile Management,s4,View Profile Details,t10,Error Handling,Error Handling,1d,API failure handling,4h,2,Sprint 2 - Profile Management,High
+21,Chahero ki Kitaab,e2,Profile Management,s5,Edit Profile Information,t11,Update Profile API,Update Profile API,2d,validation logic,6h,2,Sprint 2 - Profile Management,High
+22,Chahero ki Kitaab,e2,Profile Management,s5,Edit Profile Information,t11,Update Profile API,Update Profile API,2d,update DB fields,6h,2,Sprint 2 - Profile Management,High
+23,Chahero ki Kitaab,e2,Profile Management,s5,Edit Profile Information,t12,Edit Profile UI,Edit Profile UI,1d,input forms,4h,2,Sprint 2 - Profile Management,High
+24,Chahero ki Kitaab,e2,Profile Management,s5,Edit Profile Information,t12,Edit Profile UI,Edit Profile UI,1d,pre-fill existing data,4h,2,Sprint 2 - Profile Management,High
+25,Chahero ki Kitaab,e2,Profile Management,s5,Edit Profile Information,t13,Save Changes Flow,Save Changes Flow,1d,success/error messages,4h,2,Sprint 2 - Profile Management,High
+26,Chahero ki Kitaab,e2,Profile Management,s5,Edit Profile Information,t13,Save Changes Flow,Save Changes Flow,1d,state management,4h,2,Sprint 2 - Profile Management,High
+27,Chahero ki Kitaab,e2,Profile Management,s6,Profile Picture & Media Management,t14,Upload Profile Image,Upload Profile Image,1d,file picker integration,4h,2,Sprint 2 - Profile Management,High
+28,Chahero ki Kitaab,e2,Profile Management,s6,Profile Picture & Media Management,t14,Upload Profile Image,Upload Profile Image,1d,image validation (size/type),6h,2,Sprint 2 - Profile Management,High
+29,Chahero ki Kitaab,e2,Profile Management,s6,Profile Picture & Media Management,t15,Media Storage Handling,Media Storage Handling,2d,store image (cloud/local),6h,2,Sprint 2 - Profile Management,High
+30,Chahero ki Kitaab,e2,Profile Management,s6,Profile Picture & Media Management,t15,Media Storage Handling,Media Storage Handling,2d,generate URL,4h,2,Sprint 2 - Profile Management,High
+31,Chahero ki Kitaab,e2,Profile Management,s6,Profile Picture & Media Management,t16,Update/Delete Media,Update/Delete Media,1d,replace image,4h,2,Sprint 2 - Profile Management,High
+32,Chahero ki Kitaab,e2,Profile Management,s6,Profile Picture & Media Management,t16,Update/Delete Media,Update/Delete Media,1d,delete old media,4h,2,Sprint 2 - Profile Management,High
+33,Chahero ki Kitaab,e2,Profile Management,s7,Account Privacy Controls,t17,Privacy Settings API,Privacy Settings API,2d,"visibility options (public/private)",6h,2,Sprint 2 - Profile Management,High
+34,Chahero ki Kitaab,e2,Profile Management,s7,Account Privacy Controls,t17,Privacy Settings API,Privacy Settings API,2d,update preferences in DB,6h,2,Sprint 2 - Profile Management,High
+35,Chahero ki Kitaab,e2,Profile Management,s7,Account Privacy Controls,t18,Privacy Settings UI,Privacy Settings UI,1d,toggle controls,4h,2,Sprint 2 - Profile Management,High
+36,Chahero ki Kitaab,e2,Profile Management,s7,Account Privacy Controls,t18,Privacy Settings UI,Privacy Settings UI,1d,options selection,4h,2,Sprint 2 - Profile Management,High
+37,Chahero ki Kitaab,e2,Profile Management,s7,Account Privacy Controls,t19,Access Control Logic,Access Control Logic,2d,restrict profile visibility,6h,2,Sprint 2 - Profile Management,High
+38,Chahero ki Kitaab,e2,Profile Management,s7,Account Privacy Controls,t19,Access Control Logic,Access Control Logic,2d,enforce backend checks,6h,2,Sprint 2 - Profile Management,High
+39,Chahero ki Kitaab,e2,Profile Management,s8,Notification Preferences Management,t20,Notification Settings API,Notification Settings API,2d,store user preferences,6h,2,Sprint 2 - Profile Management,High
+40,Chahero ki Kitaab,e2,Profile Management,s8,Notification Preferences Management,t20,Notification Settings API,Notification Settings API,2d,update toggles,4h,2,Sprint 2 - Profile Management,High
+41,Chahero ki Kitaab,e2,Profile Management,s8,Notification Preferences Management,t21,Notification Settings UI,Notification Settings UI,1d,enable/disable options,4h,2,Sprint 2 - Profile Management,High
+42,Chahero ki Kitaab,e2,Profile Management,s8,Notification Preferences Management,t21,Notification Settings UI,Notification Settings UI,1d,grouped categories,4h,2,Sprint 2 - Profile Management,High
+43,Chahero ki Kitaab,e2,Profile Management,s8,Notification Preferences Management,t22,Notification Handling Logic,Notification Handling Logic,2d,filter notifications,6h,2,Sprint 2 - Profile Management,High
+44,Chahero ki Kitaab,e2,Profile Management,s8,Notification Preferences Management,t22,Notification Handling Logic,Notification Handling Logic,2d,apply preferences,6h,2,Sprint 2 - Profile Management,High
+45,Chahero ki Kitaab,e2,Profile Management,s9,Account Settings,t23,Update Account Info API,Update Account Info API,2d,change email/username,6h,2,Sprint 2 - Profile Management,High
+46,Chahero ki Kitaab,e2,Profile Management,s9,Account Settings,t23,Update Account Info API,Update Account Info API,2d,validation checks,6h,2,Sprint 2 - Profile Management,High
+47,Chahero ki Kitaab,e2,Profile Management,s9,Account Settings,t24,Account Settings UI,Account Settings UI,1d,form inputs,4h,2,Sprint 2 - Profile Management,High
+48,Chahero ki Kitaab,e2,Profile Management,s9,Account Settings,t24,Account Settings UI,Account Settings UI,1d,error display,4h,2,Sprint 2 - Profile Management,High
+49,Chahero ki Kitaab,e2,Profile Management,s9,Account Settings,t25,Verification Flow,Verification Flow,2d,email/phone verification,6h,2,Sprint 2 - Profile Management,High
+50,Chahero ki Kitaab,e2,Profile Management,s9,Account Settings,t25,Verification Flow,Verification Flow,2d,confirmation handling,4h,2,Sprint 2 - Profile Management,High
+51,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t26,Send Friend Request API,send request to another user,1d,validate user existence,4h,3,Sprint 3 - Social Connections,High
+52,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t26,Send Friend Request API,send request to another user,1d,prevent duplicate requests,4h,3,Sprint 3 - Social Connections,High
+53,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t27,Accept/Reject Request API,handle incoming requests,1d,update request status,4h,3,Sprint 3 - Social Connections,High
+54,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t27,Accept/Reject Request API,handle incoming requests,1d,notify sender,4h,3,Sprint 3 - Social Connections,High
+55,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t28,Friend Request UI,Friend Request UI,1d,show pending requests,4h,3,Sprint 3 - Social Connections,High
+56,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t28,Friend Request UI,Friend Request UI,1d,accept/reject buttons,4h,3,Sprint 3 - Social Connections,High
+57,Chahero ki Kitaab,e3,Social Connections,s10,Send & Manage Friend Requests,t28,Friend Request UI,Friend Request UI,1d,real-time updates,6h,3,Sprint 3 - Social Connections,High
+58,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t29,Fetch Friends List API,get user’s friends list,2d,pagination support,6h,3,Sprint 3 - Social Connections,High
+59,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t29,Fetch Friends List API,get user’s friends list,2d,search/filter logic,6h,3,Sprint 3 - Social Connections,High
+60,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t30,Friends List UI,Friends List UI,1d,display friends,4h,3,Sprint 3 - Social Connections,High
+61,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t30,Friends List UI,Friends List UI,1d,profile preview,4h,3,Sprint 3 - Social Connections,High
+62,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t30,Friends List UI,Friends List UI,1d,quick actions (remove/block),4h,3,Sprint 3 - Social Connections,High
+63,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t31,Remove Friend,unfriend user,1d,update relationship in DB,4h,3,Sprint 3 - Social Connections,High
+64,Chahero ki Kitaab,e3,Social Connections,s11,Friends List Management,t31,Remove Friend,unfriend user,1d,reflect changes in UI,4h,3,Sprint 3 - Social Connections,High
+65,Chahero ki Kitaab,e3,Social Connections,s12,Follow/Unfollow Users,t32,Follow User API,follow another user,1d,prevent self-follow,4h,3,Sprint 3 - Social Connections,High
+66,Chahero ki Kitaab,e3,Social Connections,s12,Follow/Unfollow Users,t32,Follow User API,follow another user,1d,update follower count,4h,3,Sprint 3 - Social Connections,High
+67,Chahero ki Kitaab,e3,Social Connections,s12,Follow/Unfollow Users,t33,Unfollow User API,remove follow relationship,1d,update counts,4h,3,Sprint 3 - Social Connections,High
+68,Chahero ki Kitaab,e3,Social Connections,s12,Follow/Unfollow Users,t33,Unfollow User API,remove follow relationship,1d,maintain consistency,4h,3,Sprint 3 - Social Connections,High
+69,Chahero ki Kitaab,e3,Social Connections,s12,Follow/Unfollow Users,t34,Follow UI,follow/unfollow button,1d,state toggle,4h,3,Sprint 3 - Social Connections,High
+70,Chahero ki Kitaab,e3,Social Connections,s12,Follow/Unfollow Users,t34,Follow UI,follow/unfollow button,1d,instant UI update,4h,3,Sprint 3 - Social Connections,High
+71,Chahero ki Kitaab,e4,Content Creation,s13,Create & Upload Post,t35,Upload Media API,upload photo/video,2d,file validation (size/type),6h,4,Sprint 4 - Content Creation,High
+72,Chahero ki Kitaab,e4,Content Creation,s13,Create & Upload Post,t35,Upload Media API,upload photo/video,2d,handle upload errors,6h,4,Sprint 4 - Content Creation,High
+73,Chahero ki Kitaab,e4,Content Creation,s13,Create & Upload Post,t36,Media Storage Handling,store media in storage,2d,generate media URL,6h,4,Sprint 4 - Content Creation,High
+74,Chahero ki Kitaab,e4,Content Creation,s13,Create & Upload Post,t36,Media Storage Handling,store media in storage,2d,optimize/compress media,6h,4,Sprint 4 - Content Creation,High
+75,Chahero ki Kitaab,e4,Content Creation,s13,Create & Upload Post,t37,Create Post API,create post with media,2d,attach caption/metadata,6h,4,Sprint 4 - Content Creation,High
+76,Chahero ki Kitaab,e4,Content Creation,s13,Create & Upload Post,t37,Create Post API,create post with media,2d,save post in DB,6h,4,Sprint 4 - Content Creation,High
+77,Chahero ki Kitaab,e4,Content Creation,s14,Post Creation UI,t38,Media Picker UI,select photo/video,1d,preview selected media,4h,4,Sprint 4 - Content Creation,High
+78,Chahero ki Kitaab,e4,Content Creation,s14,Post Creation UI,t38,Media Picker UI,select photo/video,1d,remove/change selection,4h,4,Sprint 4 - Content Creation,High
+79,Chahero ki Kitaab,e4,Content Creation,s14,Post Creation UI,t39,Post Editor UI,add caption/tags,1d,character limit validation,4h,4,Sprint 4 - Content Creation,High
+80,Chahero ki Kitaab,e4,Content Creation,s14,Post Creation UI,t39,Post Editor UI,add caption/tags,1d,hashtag/mention support,4h,4,Sprint 4 - Content Creation,High
+81,Chahero ki Kitaab,e4,Content Creation,s14,Post Creation UI,t40,Submit Post Flow,handle post submission,1d,loading state,4h,4,Sprint 4 - Content Creation,High
+82,Chahero ki Kitaab,e4,Content Creation,s14,Post Creation UI,t40,Submit Post Flow,handle post submission,1d,success/error feedback,4h,4,Sprint 4 - Content Creation,High
+83,Chahero ki Kitaab,e4,Content Creation,s15,Media Processing & Optimization,t41,Media Compression,compress images/videos,2d,reduce file size,6h,4,Sprint 4 - Content Creation,High
+84,Chahero ki Kitaab,e4,Content Creation,s15,Media Processing & Optimization,t41,Media Compression,compress images/videos,2d,maintain quality,6h,4,Sprint 4 - Content Creation,High
+85,Chahero ki Kitaab,e4,Content Creation,s15,Media Processing & Optimization,t42,Thumbnail Generation,create preview thumbnails,2d,generate image preview,6h,4,Sprint 4 - Content Creation,High
+86,Chahero ki Kitaab,e4,Content Creation,s15,Media Processing & Optimization,t42,Thumbnail Generation,create preview thumbnails,2d,store thumbnail URL,4h,4,Sprint 4 - Content Creation,High
+87,Chahero ki Kitaab,e4,Content Creation,s15,Media Processing & Optimization,t43,Format Handling,support multiple formats,2d,image/video compatibility,6h,4,Sprint 4 - Content Creation,High
+88,Chahero ki Kitaab,e4,Content Creation,s15,Media Processing & Optimization,t43,Format Handling,support multiple formats,2d,fallback handling,4h,4,Sprint 4 - Content Creation,High
+89,Chahero ki Kitaab,e5,Messaging and Chat,s16,One-to-One Chat Setup,t44,Create Chat API,initialize chat between users,2d,check existing chat,6h,5,Sprint 5 - Messaging and Chat,High
+90,Chahero ki Kitaab,e5,Messaging and Chat,s16,One-to-One Chat Setup,t44,Create Chat API,initialize chat between users,2d,create chat record,4h,5,Sprint 5 - Messaging and Chat,High
+91,Chahero ki Kitaab,e5,Messaging and Chat,s16,One-to-One Chat Setup,t45,Fetch Chat List API,get user chats,2d,sort by latest message,6h,5,Sprint 5 - Messaging and Chat,High
+92,Chahero ki Kitaab,e5,Messaging and Chat,s16,One-to-One Chat Setup,t45,Fetch Chat List API,get user chats,2d,pagination support,6h,5,Sprint 5 - Messaging and Chat,High
+93,Chahero ki Kitaab,e5,Messaging and Chat,s16,One-to-One Chat Setup,t46,Chat List UI,display conversations,1d,last message preview,4h,5,Sprint 5 - Messaging and Chat,High
+94,Chahero ki Kitaab,e5,Messaging and Chat,s16,One-to-One Chat Setup,t46,Chat List UI,display conversations,1d,unread count indicator,4h,5,Sprint 5 - Messaging and Chat,High
+95,Chahero ki Kitaab,e5,Messaging and Chat,s17,Send & Receive Messages,t47,Send Message API,send text messages,2d,validate content,6h,5,Sprint 5 - Messaging and Chat,High
+96,Chahero ki Kitaab,e5,Messaging and Chat,s17,Send & Receive Messages,t47,Send Message API,send text messages,2d,store message in DB,6h,5,Sprint 5 - Messaging and Chat,High
+97,Chahero ki Kitaab,e5,Messaging and Chat,s17,Send & Receive Messages,t48,Real-time Messaging,enable live chat,2d,websocket setup,6h,5,Sprint 5 - Messaging and Chat,High
+98,Chahero ki Kitaab,e5,Messaging and Chat,s17,Send & Receive Messages,t48,Real-time Messaging,enable live chat,2d,message delivery events,6h,5,Sprint 5 - Messaging and Chat,High
+99,Chahero ki Kitaab,e5,Messaging and Chat,s17,Send & Receive Messages,t49,Chat UI,display messages,1d,message bubbles,4h,5,Sprint 5 - Messaging and Chat,High
+100,Chahero ki Kitaab,e5,Messaging and Chat,s17,Send & Receive Messages,t49,Chat UI,display messages,1d,timestamp & status,4h,5,Sprint 5 - Messaging and Chat,High
+101,Chahero ki Kitaab,e5,Messaging and Chat,s18,Media & Post Sharing in Chat,t50,Send Media in Chat,share images/videos,2d,file upload handling,6h,5,Sprint 5 - Messaging and Chat,High
+102,Chahero ki Kitaab,e5,Messaging and Chat,s18,Media & Post Sharing in Chat,t50,Send Media in Chat,share images/videos,2d,preview before sending,4h,5,Sprint 5 - Messaging and Chat,High
+103,Chahero ki Kitaab,e5,Messaging and Chat,s18,Media & Post Sharing in Chat,t51,Share Post in Chat,send post references,1d,fetch post metadata,4h,5,Sprint 5 - Messaging and Chat,High
+104,Chahero ki Kitaab,e5,Messaging and Chat,s18,Media & Post Sharing in Chat,t51,Share Post in Chat,send post references,1d,clickable preview,4h,5,Sprint 5 - Messaging and Chat,High
+105,Chahero ki Kitaab,e5,Messaging and Chat,s18,Media & Post Sharing in Chat,t52,Media Rendering,display media in chat,1d,load thumbnails,4h,5,Sprint 5 - Messaging and Chat,High
+106,Chahero ki Kitaab,e5,Messaging and Chat,s18,Media & Post Sharing in Chat,t52,Media Rendering,display media in chat,1d,open full view,4h,5,Sprint 5 - Messaging and Chat,High
+107,Chahero ki Kitaab,e5,Messaging and Chat,s19,Temporary (Disappearing) Messages,t53,Temporary Message API,send disappearing messages,2d,set expiry time,6h,5,Sprint 5 - Messaging and Chat,High
+108,Chahero ki Kitaab,e5,Messaging and Chat,s19,Temporary (Disappearing) Messages,t53,Temporary Message API,send disappearing messages,2d,mark as temporary,4h,5,Sprint 5 - Messaging and Chat,High
+109,Chahero ki Kitaab,e5,Messaging and Chat,s19,Temporary (Disappearing) Messages,t54,Expiry Handling,auto delete messages,2d,background job/cron,6h,5,Sprint 5 - Messaging and Chat,High
+110,Chahero ki Kitaab,e5,Messaging and Chat,s19,Temporary (Disappearing) Messages,t54,Expiry Handling,auto delete messages,2d,remove from DB,4h,5,Sprint 5 - Messaging and Chat,High
+111,Chahero ki Kitaab,e5,Messaging and Chat,s19,Temporary (Disappearing) Messages,t55,UI for Temporary Chat,show timer/indicator,1d,visual distinction,4h,5,Sprint 5 - Messaging and Chat,High
+112,Chahero ki Kitaab,e5,Messaging and Chat,s19,Temporary (Disappearing) Messages,t55,UI for Temporary Chat,show timer/indicator,1d,handle expired state,4h,5,Sprint 5 - Messaging and Chat,High
+113,Chahero ki Kitaab,e6,Communities and Groups,s20,Create & Manage Groups,t56,Create Group API,create public/private group,2d,validate group data,6h,6,Sprint 6 - Communities and Groups,High
+114,Chahero ki Kitaab,e6,Communities and Groups,s20,Create & Manage Groups,t56,Create Group API,create public/private group,2d,assign creator as admin,4h,6,Sprint 6 - Communities and Groups,High
+115,Chahero ki Kitaab,e6,Communities and Groups,s20,Create & Manage Groups,t57,Update Group Settings,modify group details,1d,update name/description,4h,6,Sprint 6 - Communities and Groups,High
+116,Chahero ki Kitaab,e6,Communities and Groups,s20,Create & Manage Groups,t57,Update Group Settings,modify group details,1d,toggle public/private,4h,6,Sprint 6 - Communities and Groups,High
+117,Chahero ki Kitaab,e6,Communities and Groups,s20,Create & Manage Groups,t58,Group Management UI,manage group info,1d,edit settings,4h,6,Sprint 6 - Communities and Groups,High
+118,Chahero ki Kitaab,e6,Communities and Groups,s20,Create & Manage Groups,t58,Group Management UI,manage group info,1d,view members,4h,6,Sprint 6 - Communities and Groups,High
+119,Chahero ki Kitaab,e6,Communities and Groups,s21,Join & Membership Management,t59,Join/Request API,join or request to join group,2d,handle public/private logic,6h,6,Sprint 6 - Communities and Groups,High
+120,Chahero ki Kitaab,e6,Communities and Groups,s21,Join & Membership Management,t59,Join/Request API,join or request to join group,2d,prevent duplicate requests,4h,6,Sprint 6 - Communities and Groups,High
+121,Chahero ki Kitaab,e6,Communities and Groups,s21,Join & Membership Management,t60,Approve/Reject Members,manage join requests,1d,update membership status,4h,6,Sprint 6 - Communities and Groups,High
+122,Chahero ki Kitaab,e6,Communities and Groups,s21,Join & Membership Management,t60,Approve/Reject Members,manage join requests,1d,notify users,4h,6,Sprint 6 - Communities and Groups,High
+123,Chahero ki Kitaab,e6,Communities and Groups,s21,Join & Membership Management,t61,Leave/Remove Member,leave or remove user,1d,update member list,4h,6,Sprint 6 - Communities and Groups,High
+124,Chahero ki Kitaab,e6,Communities and Groups,s21,Join & Membership Management,t61,Leave/Remove Member,leave or remove user,1d,handle admin removal,4h,6,Sprint 6 - Communities and Groups,High
+125,Chahero ki Kitaab,e6,Communities and Groups,s22,Group Posts with Daily Limits,t62,Create Group Post API,post content in group,2d,validate daily post limit,6h,6,Sprint 6 - Communities and Groups,High
+126,Chahero ki Kitaab,e6,Communities and Groups,s22,Group Posts with Daily Limits,t62,Create Group Post API,post content in group,2d,attach media/caption,6h,6,Sprint 6 - Communities and Groups,High
+127,Chahero ki Kitaab,e6,Communities and Groups,s22,Group Posts with Daily Limits,t63,Post Limit Logic,enforce daily limit,2d,count user posts per day,6h,6,Sprint 6 - Communities and Groups,High
+128,Chahero ki Kitaab,e6,Communities and Groups,s22,Group Posts with Daily Limits,t63,Post Limit Logic,enforce daily limit,2d,restrict excess posts,4h,6,Sprint 6 - Communities and Groups,High
+129,Chahero ki Kitaab,e6,Communities and Groups,s22,Group Posts with Daily Limits,t64,Group Post UI,create/view posts,1d,show remaining post count,4h,6,Sprint 6 - Communities and Groups,High
+130,Chahero ki Kitaab,e6,Communities and Groups,s22,Group Posts with Daily Limits,t64,Group Post UI,create/view posts,1d,error on limit exceed,4h,6,Sprint 6 - Communities and Groups,High
+131,Chahero ki Kitaab,e6,Communities and Groups,s23,Roles & Permissions,t65,Assign Roles API,assign admin/member roles,2d,validate permissions,6h,6,Sprint 6 - Communities and Groups,High
+132,Chahero ki Kitaab,e6,Communities and Groups,s23,Roles & Permissions,t65,Assign Roles API,assign admin/member roles,2d,update role in DB,4h,6,Sprint 6 - Communities and Groups,High
+133,Chahero ki Kitaab,e6,Communities and Groups,s23,Roles & Permissions,t66,Permission Handling,restrict actions,2d,admin controls (limit change, remove users),6h,6,Sprint 6 - Communities and Groups,High
+134,Chahero ki Kitaab,e6,Communities and Groups,s23,Roles & Permissions,t66,Permission Handling,restrict actions,2d,member restrictions,4h,6,Sprint 6 - Communities and Groups,High
+135,Chahero ki Kitaab,e6,Communities and Groups,s23,Roles & Permissions,t67,Roles UI,display roles,1d,manage permissions,4h,6,Sprint 6 - Communities and Groups,High
+136,Chahero ki Kitaab,e6,Communities and Groups,s23,Roles & Permissions,t67,Roles UI,display roles,1d,role-based actions,4h,6,Sprint 6 - Communities and Groups,High
+137,Chahero ki Kitaab,e7,Content and Connection Recommendations,s24,Content Recommendation Feed,t68,Recommendation API,fetch personalized content,2d,ranking algorithm,6h,7,Sprint 7 - Recommendations,Medium
+138,Chahero ki Kitaab,e7,Content and Connection Recommendations,s24,Content Recommendation Feed,t68,Recommendation API,fetch personalized content,2d,filter irrelevant content,4h,7,Sprint 7 - Recommendations,Medium
+139,Chahero ki Kitaab,e7,Content and Connection Recommendations,s24,Content Recommendation Feed,t69,Feed Generation Logic,build user feed,2d,based on interactions,6h,7,Sprint 7 - Recommendations,Medium
+140,Chahero ki Kitaab,e7,Content and Connection Recommendations,s24,Content Recommendation Feed,t69,Feed Generation Logic,build user feed,2d,trending/popular content,6h,7,Sprint 7 - Recommendations,Medium
+141,Chahero ki Kitaab,e7,Content and Connection Recommendations,s24,Content Recommendation Feed,t70,Feed UI,display recommended posts,1d,infinite scroll,4h,7,Sprint 7 - Recommendations,Medium
+142,Chahero ki Kitaab,e7,Content and Connection Recommendations,s24,Content Recommendation Feed,t70,Feed UI,display recommended posts,1d,refresh mechanism,4h,7,Sprint 7 - Recommendations,Medium
+143,Chahero ki Kitaab,e7,Content and Connection Recommendations,s25,User Connection Recommendations,t71,Suggest Users API,recommend people to connect,2d,mutual connections logic,6h,7,Sprint 7 - Recommendations,Medium
+144,Chahero ki Kitaab,e7,Content and Connection Recommendations,s25,User Connection Recommendations,t71,Suggest Users API,recommend people to connect,2d,interest-based filtering,4h,7,Sprint 7 - Recommendations,Medium
+145,Chahero ki Kitaab,e7,Content and Connection Recommendations,s25,User Connection Recommendations,t72,Recommendation Logic,generate suggestions,2d,activity-based signals,6h,7,Sprint 7 - Recommendations,Medium
+146,Chahero ki Kitaab,e7,Content and Connection Recommendations,s25,User Connection Recommendations,t72,Recommendation Logic,generate suggestions,2d,popularity scoring,6h,7,Sprint 7 - Recommendations,Medium
+147,Chahero ki Kitaab,e7,Content and Connection Recommendations,s25,User Connection Recommendations,t73,Suggestions UI,display recommended users,1d,follow/connect button,4h,7,Sprint 7 - Recommendations,Medium
+148,Chahero ki Kitaab,e7,Content and Connection Recommendations,s25,User Connection Recommendations,t73,Suggestions UI,display recommended users,1d,dismiss suggestions,4h,7,Sprint 7 - Recommendations,Medium
+149,Chahero ki Kitaab,e7,Content and Connection Recommendations,s26,Trending & Popular Content,t74,Trending Algorithm,identify trending posts,2d,engagement metrics,6h,7,Sprint 7 - Recommendations,Medium
+150,Chahero ki Kitaab,e7,Content and Connection Recommendations,s26,Trending & Popular Content,t74,Trending Algorithm,identify trending posts,2d,time-based scoring,6h,7,Sprint 7 - Recommendations,Medium
+151,Chahero ki Kitaab,e7,Content and Connection Recommendations,s26,Trending & Popular Content,t75,Trending API,fetch trending content,2d,region-based filtering,6h,7,Sprint 7 - Recommendations,Medium
+152,Chahero ki Kitaab,e7,Content and Connection Recommendations,s26,Trending & Popular Content,t75,Trending API,fetch trending content,2d,limit results,4h,7,Sprint 7 - Recommendations,Medium
+153,Chahero ki Kitaab,e7,Content and Connection Recommendations,s26,Trending & Popular Content,t76,Trending UI,show trending section,1d,highlight popular posts,4h,7,Sprint 7 - Recommendations,Medium
+154,Chahero ki Kitaab,e7,Content and Connection Recommendations,s26,Trending & Popular Content,t76,Trending UI,show trending section,1d,quick navigation,4h,7,Sprint 7 - Recommendations,Medium
+155,Chahero ki Kitaab,e7,Content and Connection Recommendations,s27,Personalization & Preferences,t77,Preference Tracking,track user behavior,2d,likes/comments/views,6h,7,Sprint 7 - Recommendations,Medium
+156,Chahero ki Kitaab,e7,Content and Connection Recommendations,s27,Personalization & Preferences,t77,Preference Tracking,track user behavior,2d,store interaction data,6h,7,Sprint 7 - Recommendations,Medium
+157,Chahero ki Kitaab,e7,Content and Connection Recommendations,s27,Personalization & Preferences,t78,Personalization Engine,adjust recommendations,2d,user interests mapping,6h,7,Sprint 7 - Recommendations,Medium
+158,Chahero ki Kitaab,e7,Content and Connection Recommendations,s27,Personalization & Preferences,t78,Personalization Engine,adjust recommendations,2d,dynamic ranking,6h,7,Sprint 7 - Recommendations,Medium
+159,Chahero ki Kitaab,e7,Content and Connection Recommendations,s27,Personalization & Preferences,t79,Preference Controls UI,allow user control,1d,content preferences,4h,7,Sprint 7 - Recommendations,Medium
+160,Chahero ki Kitaab,e7,Content and Connection Recommendations,s27,Personalization & Preferences,t79,Preference Controls UI,allow user control,1d,hide/show categories,4h,7,Sprint 7 - Recommendations,Medium
+161,Chahero ki Kitaab,e8,AI Assistance for Interactions,s28,AI Chat Assistance,t80,AI Chat API,generate smart replies,2d,context understanding,6h,8,Sprint 8 - AI Assistance,Low
+162,Chahero ki Kitaab,e8,AI Assistance for Interactions,s28,AI Chat Assistance,t80,AI Chat API,generate smart replies,2d,response generation,6h,8,Sprint 8 - AI Assistance,Low
+163,Chahero ki Kitaab,e8,AI Assistance for Interactions,s28,AI Chat Assistance,t81,Chat Integration,integrate AI in chat,2d,suggest replies,4h,8,Sprint 8 - AI Assistance,Low
+164,Chahero ki Kitaab,e8,AI Assistance for Interactions,s28,AI Chat Assistance,t81,Chat Integration,integrate AI in chat,2d,quick insert option,4h,8,Sprint 8 - AI Assistance,Low
+165,Chahero ki Kitaab,e8,AI Assistance for Interactions,s28,AI Chat Assistance,t82,Chat UI Enhancements,show AI suggestions,1d,selectable responses,4h,8,Sprint 8 - AI Assistance,Low
+166,Chahero ki Kitaab,e8,AI Assistance for Interactions,s28,AI Chat Assistance,t82,Chat UI Enhancements,show AI suggestions,1d,feedback on suggestions,4h,8,Sprint 8 - AI Assistance,Low
+167,Chahero ki Kitaab,e8,AI Assistance for Interactions,s29,AI Comment Suggestions,t83,Comment AI API,generate comment suggestions,2d,analyze post content,6h,8,Sprint 8 - AI Assistance,Low
+168,Chahero ki Kitaab,e8,AI Assistance for Interactions,s29,AI Comment Suggestions,t83,Comment AI API,generate comment suggestions,2d,consider popular comments,4h,8,Sprint 8 - AI Assistance,Low
+169,Chahero ki Kitaab,e8,AI Assistance for Interactions,s29,AI Comment Suggestions,t84,Comment Integration,suggest comments while typing,1d,auto-fill options,4h,8,Sprint 8 - AI Assistance,Low
+170,Chahero ki Kitaab,e8,AI Assistance for Interactions,s29,AI Comment Suggestions,t84,Comment Integration,suggest comments while typing,1d,edit before posting,4h,8,Sprint 8 - AI Assistance,Low
+171,Chahero ki Kitaab,e8,AI Assistance for Interactions,s29,AI Comment Suggestions,t85,Comment UI,display suggestions,1d,quick select,4h,8,Sprint 8 - AI Assistance,Low
+172,Chahero ki Kitaab,e8,AI Assistance for Interactions,s29,AI Comment Suggestions,t85,Comment UI,display suggestions,1d,regenerate option,4h,8,Sprint 8 - AI Assistance,Low
+173,Chahero ki Kitaab,e8,AI Assistance for Interactions,s30,AI Content & People Discovery,t86,Discovery AI API,recommend content/users,2d,interest-based analysis,6h,8,Sprint 8 - AI Assistance,Low
+174,Chahero ki Kitaab,e8,AI Assistance for Interactions,s30,AI Content & People Discovery,t86,Discovery AI API,recommend content/users,2d,behavior tracking,6h,8,Sprint 8 - AI Assistance,Low
+175,Chahero ki Kitaab,e8,AI Assistance for Interactions,s30,AI Content & People Discovery,t87,Search Enhancement,improve search results,2d,semantic search,6h,8,Sprint 8 - AI Assistance,Low
+176,Chahero ki Kitaab,e8,AI Assistance for Interactions,s30,AI Content & People Discovery,t87,Search Enhancement,improve search results,2d,intent detection,6h,8,Sprint 8 - AI Assistance,Low
+177,Chahero ki Kitaab,e8,AI Assistance for Interactions,s30,AI Content & People Discovery,t88,Discovery UI,show AI suggestions,1d,categorized results,4h,8,Sprint 8 - AI Assistance,Low
+178,Chahero ki Kitaab,e8,AI Assistance for Interactions,s30,AI Content & People Discovery,t88,Discovery UI,show AI suggestions,1d,quick navigation,4h,8,Sprint 8 - AI Assistance,Low
+179,Chahero ki Kitaab,e8,AI Assistance for Interactions,s31,AI Hashtag Suggestions,t89,Hashtag AI API,generate relevant hashtags,2d,analyze content,6h,8,Sprint 8 - AI Assistance,Low
+180,Chahero ki Kitaab,e8,AI Assistance for Interactions,s31,AI Hashtag Suggestions,t89,Hashtag AI API,generate relevant hashtags,2d,trending hashtags,4h,8,Sprint 8 - AI Assistance,Low
+181,Chahero ki Kitaab,e8,AI Assistance for Interactions,s31,AI Hashtag Suggestions,t90,Hashtag Integration,suggest while posting,1d,auto-complete hashtags,4h,8,Sprint 8 - AI Assistance,Low
+182,Chahero ki Kitaab,e8,AI Assistance for Interactions,s31,AI Hashtag Suggestions,t90,Hashtag Integration,suggest while posting,1d,ranking relevance,4h,8,Sprint 8 - AI Assistance,Low
+183,Chahero ki Kitaab,e8,AI Assistance for Interactions,s31,AI Hashtag Suggestions,t91,Hashtag UI,display suggestions,1d,selectable tags,4h,8,Sprint 8 - AI Assistance,Low
+184,Chahero ki Kitaab,e8,AI Assistance for Interactions,s31,AI Hashtag Suggestions,t91,Hashtag UI,display suggestions,1d,refresh suggestions,4h,8,Sprint 8 - AI Assistance,Low

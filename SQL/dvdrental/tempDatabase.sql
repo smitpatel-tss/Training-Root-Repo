@@ -1,0 +1,295 @@
+-- create table demo(num int);
+
+-- insert into demo values (1),(2),(3),(null);
+
+-- select * from demo order by num
+
+-- select * from demo order by num desc
+
+-- select * from demo order by num nulls first
+
+-- select * from demo order by num desc nulls last
+
+-- select * from demo where num is null
+
+-- create table employee (
+-- employee_id int primary key,
+-- first_name varchar(255) not null,
+-- last_name varchar(255) not null,
+-- manager_id int,
+-- foreign key(manager_id)
+-- references employee(employee_id)
+-- on Delete Cascade
+-- )
+
+-- insert into employee
+-- (employee_id,first_name,last_name,manager_id)
+-- values
+-- (1,'Windy','Hays',NULL),
+-- (2,'Ava','Christensen',1),
+-- (3,'Hassan','Conner',1),
+-- (4,'Anna','Reeves',2),
+-- (5,'Sau','Norman',2),
+-- (6,'Kelsie','Hays',3),
+-- (7,'Tory','Goff',3),
+-- (8,'Salley','Lester',3)
+
+-- select * from employee
+
+-- insert into employee
+-- (employee_id,first_name,last_name,manager_id)
+-- values
+-- (9,'Smit','Patel',9);
+
+-- select
+-- e.first_name||' '||e.last_name employee,
+-- m.first_name||' '||m.last_name manager
+-- from
+-- employee e
+-- inner join employee m on e.manager_id=m.employee_id
+-- order by
+-- manager
+
+CREATE TABLE sales (
+    brand VARCHAR NOT NULL,
+    segment VARCHAR NOT NULL,
+    quantity INT NOT NULL,
+    PRIMARY KEY (brand, segment)
+);
+
+INSERT INTO sales (brand, segment, quantity)
+VALUES
+    ('ABC', 'Premium', 100),
+    ('ABC', 'Basic', 200),
+    ('XYZ', 'Premium', 100),
+    ('XYZ', 'Basic', 300)
+RETURNING *;
+
+SELECT
+    brand,
+    segment,
+    SUM (quantity)
+FROM
+    sales
+GROUP BY
+    brand,
+    segment
+
+UNION ALL
+
+SELECT
+    brand,
+    NULL,
+    SUM (quantity)
+FROM
+    sales
+GROUP BY
+    brand
+
+UNION ALL
+
+SELECT
+    NULL,
+    segment,
+    SUM (quantity)
+FROM
+    sales
+GROUP BY
+    segment
+
+UNION ALL
+
+SELECT
+    NULL,
+    NULL,
+    SUM (quantity)
+FROM
+    sales;
+
+
+SELECT brand,segment,sum(quantity)
+FROM sales
+GROUP BY 
+	GROUPING SETS(
+		(brand,segment),
+		(brand),
+		(segment),
+		()
+);
+
+SELECT
+    brand,
+    segment,
+    SUM (quantity)
+FROM
+    sales
+GROUP BY
+    CUBE (brand, segment)
+ORDER BY
+    brand,
+    segment;
+
+
+
+
+
+
+-------------------------DDL-----------------------------------
+
+CREATE TABLE accounts(
+	user_id serial  primary key,
+	username varchar(50) unique not null,
+	password varchar(50) check(length(password)>=4) not null,
+	email varchar(255) unique not null,
+	created_at timestamp not null default (CURRENT_TIMESTAMP)
+);
+
+select CURRENT_TIMESTAMP;
+
+SELECT *
+	FROM information_schema.columns
+	WHERE table_name = 'accounts'
+	ORDER BY ordinal_position;
+
+INSERT INTO
+	accounts(username,password,email)
+		VALUES
+			('john_doe', 'pass1234', 'john@example.com'),
+			('jane_smith', 'abcd1234', 'jane@example.com'),
+			('alex_king', 'king2024', 'alex@example.com'),
+			('maria_lopez', 'maria123', 'maria@example.com'),
+			('david_lee', 'davidpass', 'david@example.com'),
+			('sarah_connor', 'terminator', 'sarah@example.com'),
+			('michael_b', 'mbrown22', 'michael@example.com'),
+			('linda_white', 'whitepass', 'linda@example.com'),
+			('chris_green', 'green123', 'chris@example.com'),
+			('emma_wilson', 'emma2024', 'emma@example.com'),
+			('noah_clark', 'clarkpass', 'noah@example.com'),
+			('olivia_hall', 'olivia99', 'olivia@example.com'),
+			('liam_adams', 'liamsecure', 'liam@example.com'),
+			('ava_turner', 'ava2024', 'ava@example.com'),
+			('william_scott', 'scott123', 'william@example.com'),
+			('mia_baker', 'bakerpass', 'mia@example.com'),
+			('james_carter', 'james007', 'james@example.com'),
+			('charlotte_evans', 'charlotte1', 'charlotte@example.com'),
+			('benjamin_morris', 'benjamin22', 'benjamin@example.com'),
+			('amelia_cooper', 'amelia2024', 'amelia@example.com');
+
+SELECT * FROM accounts;
+
+
+CREATE TEMP TABLE Temp(
+	id serial primary key,
+	name varchar(250) not null,
+	empid varchar(100) unique,
+	age int check(age>18),
+	salary numeric default(10000)
+);
+
+INSERT INTO 
+	Temp (name, empid, age, salary)
+		VALUES
+			('John Smith', 'E001', 25, 12000),
+			('Alice Brown', 'E002', 30, 15000),
+			('Robert King', 'E003', 28, 11000),
+			('Maria Garcia', 'E004', 35, 18000),
+			('David Lee', 'E005', 40, 20000),
+			('Sophia Clark', 'E006', 22, 10000),
+			('James Hall', 'E007', 27, 13000),
+			('Olivia Allen', 'E008', 29, 14000),
+			('Michael Young', 'E009', 33, 17000),
+			('Emma Hernandez', 'E010', 26, 12500),
+			('William Wright', 'E011', 31, 16000),
+			('Ava Lopez', 'E012', 24, 10000),
+			('Benjamin Hill', 'E013', 45, 22000),
+			('Charlotte Scott', 'E014', 38, 19000),
+			('Daniel Green', 'E015', 23, 10500),
+			('Amelia Adams', 'E016', 34, 17500),
+			('Matthew Baker', 'E017', 29, 14500),
+			('Harper Nelson', 'E018', 21, 10000),
+			('Joseph Carter', 'E019', 36, 18500),
+			('Evelyn Mitchell', 'E020', 32, 15500);
+
+
+-- Create a table EmpDetail having EmpId as PK autogenerated, EmpNo - Sequence, EmpName
+CREATE SEQUENCE empno_seq
+START 100
+INCREMENT 1;
+
+CREATE TABLE EmpDetail (
+EmpId BIGSERIAL PRIMARY KEY,
+EmpNo INT DEFAULT nextval('empno_seq'),
+EmpName VARCHAR(100) NOT NULL
+);
+
+INSERT INTO EmpDetail(EmpName)
+	VALUES('tannu'),('dave'),('rinku');
+
+SELECT * FROM EmpDetail;
+
+
+-- Create another table EmpDetailAuto having EmpId as PK autogenerated
+-- EmpNo should be TSS-<sequence> and EmpName
+
+
+CREATE TABLE EmpDetailAuto(
+	EmpId BIGSERIAL PRIMARY KEY,
+	EmpNo VARCHAR DEFAULT concat('TSS - ',nextval('empno_seq')),
+	EmpName VARCHAR(100) NOT NULL
+);
+
+INSERT INTO EmpDetailAuto(EmpName)
+	VALUES('Mittal'),('Singhaniya'),('Mahlhotra');
+
+SELECT * FROM EmpDetailAuto;
+
+ALTER TABLE EmpDetailAuto
+	ADD COLUMN Salary NUMERIC DEFAULT 10000,
+	ADD COLUMN Tax NUMERIC GENERATED ALWAYS AS (Salary * 0.10);
+
+SELECT * FROM EmpDetailAuto;
+
+INSERT INTO EmpDetailAuto (empname,salary)
+	VALUES ('Tanmay',5000);
+
+SELECT * FROM EmpDetailAuto;
+
+
+CREATE TEMP TABLE temp1(
+	id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
+	name varchar(100) not null
+);
+
+INSERT INTO temp1(name)
+values('kuchh bhi');
+
+SELECT * FROM temp1;
+
+create table shirts(
+id serial primary key,
+name varchar not null,
+properties JSONB
+);
+
+INSERT INTO shirts (name, properties)
+VALUES
+('Ink Fusion', '{"color": "white", "size": ["S", "M", "L"]}'),
+('ThreadVerse', '{"color": "black", "size": ["S", "M", "XL"]}');
+
+select * from shirts;
+
+select name,properties->>'color' color,
+properties ->>'size' from shirts;
+
+select name,properties->>'color' color,
+properties ->>'size' from shirts
+where properties->>'color'='white';
+
+select name,properties->>'color' color,
+properties ->>'size' from shirts
+where properties->>'size'='XL';
+
+select name,properties->>'color' color,
+properties ->>'size' from shirts
+where properties->'size'?'XL';
+

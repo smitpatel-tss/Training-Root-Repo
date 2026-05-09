@@ -1,0 +1,9 @@
+<h2>Select Courses</h2>
+<input type="radio" name="filter" value="All" (change)="contentDisplay('All')">
+All
+<input type="radio" name="filter" value="Paid" (change)="contentDisplay('Paid')">
+Paid
+<input type="radio" name="filter" value="Free" (change)="contentDisplay('Free')">
+Free
+
+<app-child [courses]="content" [count]="count"></app-child>

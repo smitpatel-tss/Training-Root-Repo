@@ -1,0 +1,51 @@
+2026-03-16T15:10:46.004+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] c.t.h.HibernateIntroApplication          : Starting HibernateIntroApplication using Java 18.0.2.1 with PID 21012 (C:\Users\Smit.Patel\Desktop\Smit Codes\HibernateIntro\hibernateIntro\target\classes started by Smit.Patel in C:\Users\Smit.Patel\Desktop\Smit Codes\HibernateIntro\hibernateIntro)
+2026-03-16T15:10:46.012+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] c.t.h.HibernateIntroApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-03-16T15:10:46.135+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-16T15:10:46.137+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-16T15:10:47.796+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-16T15:10:47.923+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 103 ms. Found 1 JPA repository interface.
+2026-03-16T15:10:48.896+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-16T15:10:48.923+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-16T15:10:48.923+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-16T15:10:49.037+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2899 ms
+2026-03-16T15:10:49.436+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-16T15:10:49.565+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.4.Final
+2026-03-16T15:10:50.601+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-16T15:10:50.672+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-16T15:10:51.118+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@63c9f729
+2026-03-16T15:10:51.123+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-16T15:10:51.288+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/studentDatabase]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: studentDatabase/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-16T15:10:53.487+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-16T15:10:53.658+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-16T15:10:53.817+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-16T15:10:54.195+05:30  WARN 21012 --- [hibernateIntro] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-16T15:10:54.784+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-16T15:10:54.792+05:30  INFO 21012 --- [hibernateIntro] [restartedMain] c.t.h.HibernateIntroApplication          : Started HibernateIntroApplication in 9.805 seconds (process running for 11.465)
+2026-03-16T15:11:02.542+05:30  INFO 21012 --- [hibernateIntro] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-16T15:11:02.543+05:30  INFO 21012 --- [hibernateIntro] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-16T15:11:02.546+05:30  INFO 21012 --- [hibernateIntro] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-03-16T15:11:02.869+05:30 ERROR 21012 --- [hibernateIntro] [http-nio-8080-exec-2] c.t.h.exception.GlobalExceptionHandler   : Validation failed for argument [0] in public com.tss.hibernateIntro.dto.response.StudentResponseDto com.tss.hibernateIntro.controller.StudentController.addStudent(com.tss.hibernateIntro.dto.request.StudentRequestDto): [Field error in object 'studentRequestDto' on field 'name': rejected value []; codes [NotBlank.studentRequestDto.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [studentRequestDto.name,name]; arguments []; default message [name]]; default message [Name Can not be Blank]] 
+2026-03-16T15:11:02.957+05:30  WARN 21012 --- [hibernateIntro] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public com.tss.hibernateIntro.dto.response.StudentResponseDto com.tss.hibernateIntro.controller.StudentController.addStudent(com.tss.hibernateIntro.dto.request.StudentRequestDto): [Field error in object 'studentRequestDto' on field 'name': rejected value []; codes [NotBlank.studentRequestDto.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [studentRequestDto.name,name]; arguments []; default message [name]]; default message [Name Can not be Blank]] ]
+2026-03-16T15:17:04.843+05:30  WARN 21012 --- [hibernateIntro] [http-nio-8080-exec-4] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2026-03-16T15:17:53.500+05:30  INFO 21012 --- [hibernateIntro] [http-nio-8080-exec-6] c.t.h.controller.StudentController       : Got all Students
+2026-03-16T15:17:54.708+05:30  INFO 21012 --- [hibernateIntro] [http-nio-8080-exec-6] c.t.h.service.StudentServiceImpl         : Got all Students
+2026-03-16T15:17:54.759+05:30  WARN 21012 --- [hibernateIntro] [http-nio-8080-exec-6] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-03-16T15:26:20.837+05:30  INFO 21012 --- [hibernateIntro] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-16T15:26:21.247+05:30  INFO 21012 --- [hibernateIntro] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-03-16T15:26:21.290+05:30  INFO 21012 --- [hibernateIntro] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-16T15:26:21.349+05:30  INFO 21012 --- [hibernateIntro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-03-16T15:26:21.368+05:30  INFO 21012 --- [hibernateIntro] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

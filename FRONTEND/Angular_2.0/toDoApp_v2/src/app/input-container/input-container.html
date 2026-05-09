@@ -1,0 +1,4 @@
+<div class="input-container">
+    <input-box (taskGenerated)="addTask($event)"></input-box>
+    <component-displayer [heading]="'Pending Tasks'" [componentList]="getPendingTaskComponents()"></component-displayer>
+</div>

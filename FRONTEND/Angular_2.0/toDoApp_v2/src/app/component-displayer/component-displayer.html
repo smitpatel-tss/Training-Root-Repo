@@ -1,0 +1,13 @@
+<div class="component-displayer">
+    <h1>{{heading}}</h1>
+    <div class="list-container">
+    <ng-container *ngFor="let component of componentList">
+        <ng-container *ngComponentOutlet="
+            component.component;
+            inputs: component.inputs
+            ">
+            
+        </ng-container>
+    </ng-container>
+    </div>
+</div>

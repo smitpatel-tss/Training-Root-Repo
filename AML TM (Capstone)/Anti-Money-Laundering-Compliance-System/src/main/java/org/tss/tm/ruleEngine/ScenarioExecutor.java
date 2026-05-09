@@ -1,0 +1,88 @@
+package org.tss.tm.ruleEngine;
+
+import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.stereotype.Service;
+import org.tss.tm.common.enums.ErrorSeverity;
+import org.tss.tm.entity.tenant.RuleEngineError;
+import org.tss.tm.repository.RuleEngineErrorRepo;
+import org.tss.tm.service.interfaces.ParamService;
+
+import java.time.LocalDate;
+import java.time.temporal.ChronoUnit;
+import java.util.Map;
+import java.util.UUID;
+
+@Slf4j
+@Service
+@RequiredArgsConstructor
+public class ScenarioExecutor {
+
+    private final AmlExecutionEngine engine;
+    private final ParamService paramService;
+    private final RuleEngineErrorRepo ruleEngineErrorRepo;
+
+    public void runScenario(AmlScenarioBlueprint blueprint, UUID jobId, LocalDate fromDate, LocalDate toDate) {
+
+        Map<String, Map<String, Object>> nestedParams = paramService.getParams(blueprint.getScenarioId());
+
+        if (nestedParams == null || nestedParams.isEmpty()) {
+            RuleEngineError ruleEngineError = RuleEngineError.builder()
+                    .info("Parameter Failure: No parameters configured for this scenario at all")
+                    .scenarioCode(blueprint.getScenarioCode())
+                    .jobId(String.valueOf(jobId))
+                    .severity(ErrorSeverity.HIGH).build();
+            ruleEngineErrorRepo.save(ruleEngineError);
+            throw new IllegalArgumentException("No parameters found for scenario " + blueprint.getScenarioCode());
+        }
+
+        if (!blueprint.isAggregateScenario()) {
+            engine.executeSingleTxnScenario(blueprint, nestedParams, fromDate, toDate, jobId);
+            return;
+        }
+
+        Map<String, Object> commonParams = nestedParams.get("COMMON");
+        if (commonParams == null) {
+            RuleEngineError ruleEngineError = RuleEngineError.builder()
+                    .info("Parameter Failure: No COMMON parameter block found for aggregate scenario")
+                    .scenarioCode(blueprint.getScenarioCode())
+                    .jobId(String.valueOf(jobId))
+                    .severity(ErrorSeverity.MEDIUM).build();
+            ruleEngineErrorRepo.save(ruleEngineError);
+            throw new IllegalArgumentException("COMMON keys not found for aggregate scenario");
+        }
+
+        long lookbackDays = (long) commonParams.getOrDefault("LOOKBACK_DAYS", 0);
+        long lookbackWindow = ChronoUnit.DAYS.between(fromDate, toDate) + 1;
+
+        if (lookbackDays <= 0) {
+            RuleEngineError ruleEngineError = RuleEngineError.builder()
+                    .info("Parameter Failure: Negative or zero value of look back days")
+                    .scenarioCode(blueprint.getScenarioCode())
+                    .jobId(String.valueOf(jobId))
+                    .severity(ErrorSeverity.MEDIUM).build();
+            ruleEngineErrorRepo.save(ruleEngineError);
+            throw new IllegalArgumentException("Days must be positive integer values.");
+        }
+
+        if (lookbackWindow < lookbackDays) {
+            RuleEngineError ruleEngineError = RuleEngineError.builder()
+                    .info("Warning: Minimum " + lookbackDays + " required, provided: " + lookbackWindow)
+                    .scenarioCode(blueprint.getScenarioCode())
+                    .jobId(String.valueOf(jobId))
+                    .severity(ErrorSeverity.HIGH).build();
+            ruleEngineErrorRepo.save(ruleEngineError);
+            log.warn("Partial execution: Minimum required {} days, provided {}", lookbackDays, lookbackWindow);
+
+            engine.executeMultipleTxnScenario(blueprint, nestedParams, toDate, jobId, lookbackWindow);
+            return;
+        }
+
+        long totalWindows = lookbackWindow - lookbackDays + 1;
+
+        for (int i = 0; i < totalWindows; i++) {
+            LocalDate slidingToDate = toDate.minusDays(i);
+            engine.executeMultipleTxnScenario(blueprint, nestedParams, slidingToDate, jobId, lookbackDays);
+        }
+    }
+}
